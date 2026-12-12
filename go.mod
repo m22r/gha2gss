@@ -2,7 +2,7 @@ module github.com/m22r/gha2gss
 
 go 1.26.0
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/google/go-github/v48 v48.2.0
